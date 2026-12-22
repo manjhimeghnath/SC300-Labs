@@ -47,7 +47,7 @@ flowchart LR
 
 | ID | Complex enterprise problem | Technology | Automation and runbook possibility |
 |---|---|---|---|
-| **IM-001** | Domain controller DNS misconfiguration | AD DS | **DNS health probe**; schedule/trigger evidence collection, create ticket and route any corrective action via **Read-only first** execution. |
+| **IMIn&nbsp;-001** | Domain controller DNS misconfiguration | AD DS | **DNS health probe**; schedule/trigger evidence collection, create ticket and route any corrective action via **Read-only first** execution. |
 | **IM-002** | Kerberos clock skew | AD DS | **Time drift monitor**; schedule/trigger evidence collection, create ticket and route any corrective action via **Read-only first** execution. |
 | **IM-003** | Replication lag changes authorization | AD DS | **Replication watchdog**; schedule/trigger evidence collection, create ticket and route any corrective action via **Read-only first** execution. |
 | **IM-004** | Repeated account lockouts | AD DS | **Lockout correlator**; schedule/trigger evidence collection, create ticket and route any corrective action via **Read-only first** execution. |
