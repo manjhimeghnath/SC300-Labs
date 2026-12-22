@@ -53,7 +53,6 @@ flowchart LR
 **Reading guide:** Each row is an independent realistic *hypothetical* problem. The remediation columns are progressive, not automatic execution instructions. For suspected compromise, preserve evidence before changes and follow the incident commander’s containment decision.
 
 ### AD DS foundations and hybrid synchronization
----
 
 | ID | Complex real-world issue / problem scenario | Microsoft technology | L1: Analyst triage and escalation | L2: Engineer remediation and validation | L3: Architect root-cause and prevention  Automation opportunity / executable runbook design | Execution mode |
 |---|---|---|---|---|---|---|---|
